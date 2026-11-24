@@ -61,7 +61,7 @@ TITLE_FIELDS = ["job_title", "position", "title", "name"]
 MAX_PICKER_OPTIONS = 12
 # A text column with at most this many distinct values (some repeated) gets a dropdown in the
 # sidebar filters and in the popup's edit form
-MAX_ENUM_OPTIONS = 20
+MAX_ENUM_OPTIONS = 30
 STATUS_LABELS = {
     "...": "… unseen",
     "n": "n · no",
